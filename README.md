@@ -21,6 +21,10 @@ ChipDraw 是可離線使用的向量畫板，支援以圖層編輯幾何物件�
 
 要試畫矩形，先選繪圖工具列的矩形工具和對角點畫法，再依序點選兩角。按 Esc 可取消預覽。[工作區操作指南](docs/guides/WORKSPACE.md) · [繪圖工具與手勢](docs/guides/DRAWING_TOOL_INTERACTIONS.md) · [GitHub Wiki](https://github.com/nurtasihram/ChipChip/wiki)
 
+## ChipDraw 特性規格
+
+空間綫面如何構造、閉合圖形與接口如何判定、觀察窗如何編譯，以及曲綫擬合的位精密度與保眞比段，見[幾何構造、觀察窗與曲綫擬合](docs/reference/GEOMETRY_OBSERVATION_AND_FITTING.md)。
+
 ## 工程目錄
 
 | 路徑 | 內容 |
